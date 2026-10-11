@@ -90,7 +90,7 @@ class EarthquakeDatabase:
         earthquakes = []
 
         for earthquake in self.earthquakes:
-            if earthquake.location_name.lower() == location.lower:
+            if earthquake.location_name.lower() == location.lower():
                 earthquakes.append(earthquake)
             
         return earthquakes
