@@ -1,0 +1,40 @@
+- load_data():
+Time complexity: O(NlogN)
+
+Storage complexity: O(N)
+
+- find_by_location():
+Time complexity: O(N)
+
+Storage complexity: O(N)
+
+- find_by_id():
+Time complexity: O(N)
+
+Storage complexity: O(1)
+
+- find_strongest():
+Time complexity: O(N)
+
+Storage complexity: O(1)
+
+- find_nearby():
+Time complexity: O(N)
+
+Storage complexity: O(N)
+
+- find_k_strongest():
+Time complexity: O(N^2)
+
+Storage complexity: O(N + k) where 'k' is the number of passes
+
+- find_duplicate():
+Time complexity: O(N)
+
+Storage complexity: O(N)
+
+- find_busiest_day():
+Time complexity: O(N)
+
+Storage complexity: O(N)
+
